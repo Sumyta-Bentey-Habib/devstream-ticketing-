@@ -1,0 +1,69 @@
+{
+  "event": {
+    "name": "Dhaka Winter Concert",
+    "venue": "Dhaka",
+    "startsAt": "2027-01-15T19:00:00+06:00",
+    "timezone": "Asia/Dhaka",
+    "maxSeatsPerBooking": 6,
+    "holdMinutes": 8,
+    "serviceFeeBps": 250,
+    "serviceFeeMinPoisha": 4000,
+    "serviceFeeMaxPoisha": 15000,
+    "vatBps": 500,
+    "refundTiers": [
+      { "minHours": 72, "percent": 90 },
+      { "minHours": 24, "percent": 50 },
+      { "minHours": 0, "percent": 0 }
+    ]
+  },
+  "sections": [
+    {
+      "name": "VIP",
+      "pricePoisha": 350000,
+      "rows": ["A", "B"],
+      "seatsPerRow": 10,
+      "sortOrder": 1
+    },
+    {
+      "name": "GOLD",
+      "pricePoisha": 225000,
+      "rows": ["C", "D", "E", "F"],
+      "seatsPerRow": 12,
+      "sortOrder": 2
+    },
+    {
+      "name": "SILVER",
+      "pricePoisha": 127500,
+      "rows": ["G", "H", "J", "K", "L", "M"],
+      "seatsPerRow": 15,
+      "sortOrder": 3
+    }
+  ],
+  "promotions": [
+    {
+      "kind": "early_bird",
+      "config": {
+        "percent": 12,
+        "until": "2026-12-31T18:00:00.000Z",
+        "sectionNames": ["GOLD", "SILVER"]
+      }
+    },
+    {
+      "kind": "group",
+      "config": {
+        "percent": 8,
+        "minSeats": 4
+      }
+    },
+    {
+      "kind": "coupon",
+      "config": {
+        "code": "STAGE15",
+        "percent": 15,
+        "capPoisha": 60000,
+        "minSubtotalPoisha": 500000,
+        "until": "2027-01-09T18:00:00.000Z"
+      }
+    }
+  ]
+}
