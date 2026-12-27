@@ -1,0 +1,8 @@
+.legend { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-5); }
+.item { display: inline-flex; align-items: center; gap: var(--space-2); }
+.swatch { width: 18px; height: 18px; border-radius: 6px; border: 1px solid transparent; }
+.label { font-size: var(--font-size-sm); color: var(--color-text-muted); }
+.available { background: var(--seat-available-bg); border-color: var(--seat-available-border); }
+.selected { background: var(--seat-selected-bg); border-color: var(--seat-selected-border); }
+.held { background: var(--seat-held-bg); border-color: var(--seat-held-border); }
+.booked { background: var(--seat-booked-bg); border-color: var(--seat-booked-border); }

@@ -1,0 +1,3 @@
+.container { padding: var(--space-8); background: #fff; border: 1px solid #fecaca; border-radius: var(--radius-lg); text-align: center; }
+.title { font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); color: #991b1b; }
+.description { margin: var(--space-2) auto var(--space-5); max-width: 460px; color: var(--color-text-muted); }

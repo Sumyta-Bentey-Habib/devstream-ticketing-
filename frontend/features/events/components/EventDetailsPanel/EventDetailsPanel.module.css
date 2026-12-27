@@ -1,0 +1,12 @@
+.card { display: flex; flex-direction: column; gap: var(--space-5); }
+.category { display: inline-flex; align-self: flex-start; padding: 0.35rem 0.75rem; border-radius: 999px; background: var(--color-primary-subtle); color: var(--color-primary); font-size: var(--font-size-xs); font-weight: 700; text-transform: capitalize; }
+.title { font-size: 2.25rem; line-height: 1.15; font-weight: 700; color: var(--color-text); letter-spacing: -0.02em; }
+.metaGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); padding: var(--space-4) 0; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
+.metaItem { display: flex; flex-direction: column; gap: 4px; }
+.metaLabel { font-size: var(--font-size-xs); font-weight: 600; color: var(--color-text-subtle); text-transform: uppercase; letter-spacing: 0.04em; }
+.metaValue { font-size: var(--font-size-sm); color: var(--color-text); line-height: 1.6; }
+.sectionTitle { font-size: var(--font-size-lg); font-weight: 600; color: var(--color-text); margin-bottom: var(--space-2); }
+.description { color: var(--color-text-muted); line-height: 1.8; }
+.tags { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.tag { padding: 0.35rem 0.7rem; border-radius: 999px; background: #f1f5f9; color: var(--color-text-muted); font-size: var(--font-size-xs); font-weight: 500; }
+@media (max-width: 640px) { .title { font-size: 1.8rem; } .metaGrid { grid-template-columns: 1fr; } }

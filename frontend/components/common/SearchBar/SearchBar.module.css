@@ -1,0 +1,6 @@
+.form { display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)) auto; gap: var(--space-4); align-items: end; padding: var(--space-5); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+.fieldGrow { min-width: 0; }
+.field { min-width: 0; }
+.action { min-width: 160px; }
+@media (max-width: 1100px) { .form { grid-template-columns: repeat(2, minmax(0, 1fr)); } .action { grid-column: span 2; } }
+@media (max-width: 640px) { .form { grid-template-columns: 1fr; padding: var(--space-4); } .action { grid-column: auto; min-width: 0; } }

@@ -1,0 +1,12 @@
+.card { overflow: hidden; display: flex; flex-direction: column; height: 100%; transition: transform var(--transition-fast), box-shadow var(--transition-fast); }
+.card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.imageWrap { position: relative; width: 100%; aspect-ratio: 4 / 3; background: #e2e8f0; }
+.image { object-fit: cover; }
+.category { position: absolute; top: 12px; left: 12px; padding: 0.35rem 0.7rem; border-radius: 999px; background: rgba(255,255,255,0.95); color: var(--color-text); font-size: 0.72rem; font-weight: 700; text-transform: capitalize; box-shadow: var(--shadow-sm); }
+.body { padding: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); flex: 1; }
+.date { font-size: var(--font-size-sm); color: var(--color-primary); font-weight: var(--font-weight-medium); }
+.title { font-size: 1.15rem; line-height: 1.35; font-weight: 600; color: var(--color-text); }
+.venue { font-size: var(--font-size-sm); color: var(--color-text-muted); margin-bottom: var(--space-2); }
+.footer { margin-top: auto; padding-top: var(--space-4); display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-3); }
+.from { display: block; font-size: var(--font-size-xs); color: var(--color-text-subtle); margin-bottom: 2px; }
+.price { font-size: var(--font-size-lg); font-weight: 700; color: var(--color-text); }

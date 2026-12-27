@@ -1,0 +1,1 @@
+export { BookingAnalyticsChart } from './BookingAnalyticsChart';

@@ -1,0 +1,12 @@
+.container { display: flex; flex-direction: column; gap: var(--space-6); }
+.screenWrap { padding: 0 var(--space-8); }
+.screen { height: 36px; border-radius: 0 0 40px 40px; background: linear-gradient(180deg, #e0e7ff, #eef2ff); border: 1px solid #c7d2fe; border-top: 0; color: #4338ca; font-size: var(--font-size-xs); font-weight: 600; display: flex; align-items: center; justify-content: center; letter-spacing: 0.04em; text-transform: uppercase; }
+.sections { display: flex; flex-direction: column; gap: var(--space-6); overflow-x: auto; padding-bottom: var(--space-2); }
+.section { min-width: 520px; }
+.sectionHeader { margin-bottom: var(--space-3); }
+.sectionName { font-size: var(--font-size-sm); font-weight: 600; color: var(--color-text); }
+.rows { display: flex; flex-direction: column; gap: var(--space-2); }
+.row { display: grid; grid-template-columns: 24px 1fr; align-items: center; gap: var(--space-3); }
+.rowLabel { font-size: var(--font-size-xs); font-weight: 600; color: var(--color-text-subtle); text-align: center; }
+.seats { display: flex; gap: var(--space-2); flex-wrap: nowrap; }
+@media (max-width: 640px) { .screenWrap { padding: 0 var(--space-4); } .section { min-width: 420px; } }

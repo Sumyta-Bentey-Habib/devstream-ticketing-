@@ -1,0 +1,2 @@
+.list { display: flex; flex-direction: column; gap: var(--space-5); }
+.item { display: flex; flex-direction: column; gap: var(--space-3); }
