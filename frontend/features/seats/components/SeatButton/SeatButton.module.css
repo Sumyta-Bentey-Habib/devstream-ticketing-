@@ -1,0 +1,20 @@
+.seat {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-size: 0.72rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+.seat:hover:not(:disabled) { transform: translateY(-1px); }
+.seat:disabled { cursor: not-allowed; }
+.available { background: var(--seat-available-bg); border-color: var(--seat-available-border); color: var(--seat-available-text); }
+.available:hover:not(:disabled) { border-color: var(--color-primary); color: var(--color-primary); background: #f8faff; }
+.selected { background: var(--seat-selected-bg); border-color: var(--seat-selected-border); color: var(--seat-selected-text); box-shadow: 0 2px 6px rgba(79,70,229,0.25); }
+.held { background: var(--seat-held-bg); border-color: var(--seat-held-border); color: var(--seat-held-text); }
+.booked { background: var(--seat-booked-bg); border-color: var(--seat-booked-border); color: var(--seat-booked-text); }
+@media (max-width: 640px) { .seat { width: 32px; height: 32px; font-size: 0.68rem; } }

@@ -1,0 +1,1 @@
+export { VenueInfoCard } from './VenueInfoCard';

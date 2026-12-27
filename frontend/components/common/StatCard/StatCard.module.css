@@ -1,0 +1,7 @@
+.card { display: flex; flex-direction: column; gap: var(--space-2); }
+.label { font-size: var(--font-size-sm); color: var(--color-text-muted); font-weight: var(--font-weight-medium); }
+.value { font-size: 2rem; line-height: 1.1; font-weight: 700; color: var(--color-text); letter-spacing: -0.02em; }
+.change { font-size: var(--font-size-sm); }
+.up { color: #15803d; }
+.down { color: #b91c1c; }
+.flat { color: var(--color-text-subtle); }

@@ -1,0 +1,6 @@
+.list { display: flex; flex-direction: column; gap: var(--space-3); }
+.item { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-4); padding: var(--space-3) 0; border-bottom: 1px solid var(--color-border); }
+.item:last-child { border-bottom: none; padding-bottom: 0; }
+.seat { font-size: var(--font-size-sm); font-weight: 600; color: var(--color-text); }
+.category { font-size: var(--font-size-xs); color: var(--color-text-subtle); margin-top: 2px; text-transform: capitalize; }
+.price { font-size: var(--font-size-sm); font-weight: 500; color: var(--color-text); }

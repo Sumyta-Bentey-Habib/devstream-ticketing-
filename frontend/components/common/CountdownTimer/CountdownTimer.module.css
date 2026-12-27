@@ -1,0 +1,11 @@
+.container { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-5); border-radius: var(--radius-md); background: #eef2ff; border: 1px solid #c7d2fe; }
+.label { font-size: var(--font-size-sm); color: #4338ca; font-weight: var(--font-weight-medium); }
+.time { font-size: 1.5rem; font-weight: 700; color: #312e81; letter-spacing: 0.02em; }
+.message { font-size: var(--font-size-sm); color: #4338ca; text-align: right; }
+.warning { background: #fffbeb; border-color: #fde68a; }
+.warning .label, .warning .message { color: #92400e; }
+.warning .time { color: #b45309; }
+.expired { background: #fef2f2; border-color: #fecaca; }
+.expired .label, .expired .message { color: #b91c1c; }
+.expired .time { color: #b91c1c; }
+@media (max-width: 640px) { .container { flex-direction: column; align-items: flex-start; } .message { text-align: left; } }

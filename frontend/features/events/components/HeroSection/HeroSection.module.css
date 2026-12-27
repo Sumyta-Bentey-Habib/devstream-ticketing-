@@ -1,0 +1,20 @@
+.hero { padding: var(--space-10) 0 var(--space-8); }
+.inner { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: var(--space-8); align-items: end; margin-bottom: var(--space-8); }
+.content { max-width: 720px; }
+.eyebrow { display: inline-flex; padding: 0.4rem 0.8rem; border-radius: 999px; background: var(--color-primary-subtle); color: var(--color-primary); font-size: var(--font-size-sm); font-weight: 600; margin-bottom: var(--space-5); }
+.title { font-size: 3.25rem; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em; color: var(--color-text); margin-bottom: var(--space-5); max-width: 760px; }
+.subtitle { font-size: 1.125rem; line-height: 1.8; color: var(--color-text-muted); max-width: 640px; margin-bottom: var(--space-8); }
+.actions { display: flex; gap: var(--space-4); flex-wrap: wrap; margin-bottom: var(--space-8); }
+.stats { display: flex; gap: var(--space-8); flex-wrap: wrap; }
+.stat { display: flex; flex-direction: column; gap: 2px; }
+.statValue { font-size: 1.25rem; font-weight: 700; color: var(--color-text); }
+.statLabel { font-size: var(--font-size-sm); color: var(--color-text-subtle); }
+.panel { display: flex; justify-content: flex-end; }
+.panelCard { width: 100%; max-width: 360px; padding: var(--space-6); background: linear-gradient(180deg, #ffffff, #f8faff); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); }
+.panelLabel { font-size: var(--font-size-sm); font-weight: 700; color: var(--color-text); margin-bottom: var(--space-4); }
+.panelList { list-style: none; display: flex; flex-direction: column; gap: var(--space-3); }
+.panelItem { display: flex; align-items: flex-start; gap: var(--space-3); color: var(--color-text-muted); font-size: var(--font-size-sm); line-height: 1.7; }
+.panelDot { width: 8px; height: 8px; margin-top: 7px; border-radius: 50%; background: var(--color-primary); flex-shrink: 0; }
+.searchWrap { margin-top: var(--space-4); }
+@media (max-width: 1024px) { .inner { grid-template-columns: 1fr; } .panel { justify-content: flex-start; } .panelCard { max-width: none; } }
+@media (max-width: 768px) { .title { font-size: 2.4rem; } .subtitle { font-size: 1rem; } .stats { gap: var(--space-5); } }

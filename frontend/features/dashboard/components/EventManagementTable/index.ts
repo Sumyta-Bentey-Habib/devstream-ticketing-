@@ -1,0 +1,1 @@
+export { EventManagementTable } from './EventManagementTable';
